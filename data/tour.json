@@ -1,0 +1,900 @@
+{
+  "version": 1,
+  "site": {
+    "title": "埔里黃氏祖塔",
+    "subtitle": "720° 實景環場導覽",
+    "description": "以 11K 超高解析度 720° 環場實景完整記錄埔里黃氏祖塔周邊景致與空間脈絡。拖曳畫面即可自由環顧，雙指或滾輪可放大細覽建築與碑匾細節。",
+    "captureDate": "2025-01-30",
+    "coverSpotId": "spot-01"
+  },
+  "minimap": {
+    "rotationDeg": 0
+  },
+  "images": {
+    "R0010116": {
+      "id": "R0010116",
+      "filename": "R0010116.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:36:21+08:00",
+      "displayTime": "09:36",
+      "lat": 23.942347,
+      "lon": 120.953981,
+      "alt": 461.5,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010117": {
+      "id": "R0010117",
+      "filename": "R0010117.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:36:29+08:00",
+      "displayTime": "09:36",
+      "lat": 23.942347,
+      "lon": 120.953986,
+      "alt": 461.8,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010118": {
+      "id": "R0010118",
+      "filename": "R0010118.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:40:41+08:00",
+      "displayTime": "09:40",
+      "lat": 23.942261,
+      "lon": 120.953967,
+      "alt": 465.5,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010119": {
+      "id": "R0010119",
+      "filename": "R0010119.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:40:49+08:00",
+      "displayTime": "09:40",
+      "lat": 23.942261,
+      "lon": 120.953969,
+      "alt": 465.5,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010121": {
+      "id": "R0010121",
+      "filename": "R0010121.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:43:52+08:00",
+      "displayTime": "09:43",
+      "lat": 23.942219,
+      "lon": 120.953933,
+      "alt": 465.7,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010122": {
+      "id": "R0010122",
+      "filename": "R0010122.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:45:15+08:00",
+      "displayTime": "09:45",
+      "lat": 23.942161,
+      "lon": 120.953914,
+      "alt": 463.9,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010123": {
+      "id": "R0010123",
+      "filename": "R0010123.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:45:23+08:00",
+      "displayTime": "09:45",
+      "lat": 23.942167,
+      "lon": 120.953908,
+      "alt": 464.5,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010124": {
+      "id": "R0010124",
+      "filename": "R0010124.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:46:49+08:00",
+      "displayTime": "09:46",
+      "lat": 23.942194,
+      "lon": 120.953908,
+      "alt": 462.5,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010125": {
+      "id": "R0010125",
+      "filename": "R0010125.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:47:01+08:00",
+      "displayTime": "09:47",
+      "lat": 23.942192,
+      "lon": 120.953906,
+      "alt": 462.8,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010126": {
+      "id": "R0010126",
+      "filename": "R0010126.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:51:21+08:00",
+      "displayTime": "09:51",
+      "lat": 23.942044,
+      "lon": 120.953967,
+      "alt": 472,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010127": {
+      "id": "R0010127",
+      "filename": "R0010127.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:51:30+08:00",
+      "displayTime": "09:51",
+      "lat": 23.942042,
+      "lon": 120.953967,
+      "alt": 472,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010128": {
+      "id": "R0010128",
+      "filename": "R0010128.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:51:36+08:00",
+      "displayTime": "09:51",
+      "lat": 23.942042,
+      "lon": 120.953961,
+      "alt": 471.9,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010129": {
+      "id": "R0010129",
+      "filename": "R0010129.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:53:25+08:00",
+      "displayTime": "09:53",
+      "lat": 23.942144,
+      "lon": 120.953811,
+      "alt": 466.2,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010130": {
+      "id": "R0010130",
+      "filename": "R0010130.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:53:33+08:00",
+      "displayTime": "09:53",
+      "lat": 23.942147,
+      "lon": 120.953808,
+      "alt": 466.1,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010131": {
+      "id": "R0010131",
+      "filename": "R0010131.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:53:39+08:00",
+      "displayTime": "09:53",
+      "lat": 23.942147,
+      "lon": 120.953808,
+      "alt": 466.1,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010132": {
+      "id": "R0010132",
+      "filename": "R0010132.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:55:28+08:00",
+      "displayTime": "09:55",
+      "lat": 23.942017,
+      "lon": 120.953858,
+      "alt": 464.8,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010133": {
+      "id": "R0010133",
+      "filename": "R0010133.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:55:35+08:00",
+      "displayTime": "09:55",
+      "lat": 23.942025,
+      "lon": 120.953861,
+      "alt": 462.7,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010134": {
+      "id": "R0010134",
+      "filename": "R0010134.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:57:56+08:00",
+      "displayTime": "09:57",
+      "lat": 23.942033,
+      "lon": 120.953853,
+      "alt": 467.1,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010135": {
+      "id": "R0010135",
+      "filename": "R0010135.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:58:02+08:00",
+      "displayTime": "09:58",
+      "lat": 23.942042,
+      "lon": 120.953847,
+      "alt": 466.9,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010136": {
+      "id": "R0010136",
+      "filename": "R0010136.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:59:36+08:00",
+      "displayTime": "09:59",
+      "lat": 23.942161,
+      "lon": 120.953917,
+      "alt": 466.1,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    },
+    "R0010137": {
+      "id": "R0010137",
+      "filename": "R0010137.JPG",
+      "width": 11008,
+      "height": 5504,
+      "capturedAt": "2025-01-30T09:59:42+08:00",
+      "displayTime": "09:59",
+      "lat": 23.942167,
+      "lon": 120.953914,
+      "alt": 464.3,
+      "levels": [
+        {
+          "width": 4096,
+          "cols": 8,
+          "rows": 4
+        },
+        {
+          "width": 11008,
+          "cols": 16,
+          "rows": 8
+        }
+      ]
+    }
+  },
+  "spots": [
+    {
+      "id": "spot-01",
+      "visible": true,
+      "title": "祖塔前方",
+      "subtitle": "拍攝時間 09:36・海拔 461.5m",
+      "description": "此處為埔里黃氏祖塔第 1 號實景採樣點位（共收錄 2 張環景連拍，預設代表影像 R0010116）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010116",
+      "candidateImageIds": [
+        "R0010116",
+        "R0010117"
+      ],
+      "initialView": {
+        "yaw": 0.1588,
+        "pitch": 0.0482,
+        "zoom": 45
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797005320562",
+          "targetSpotId": "spot-02",
+          "label": "前往 祖塔外庭",
+          "yaw": 6.0719,
+          "pitch": -0.0788
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-02",
+      "visible": true,
+      "title": "祖塔外庭",
+      "subtitle": "拍攝時間 09:40・海拔 465.5m",
+      "description": "此處為埔里黃氏祖塔第 2 號實景採樣點位（共收錄 2 張環景連拍，預設代表影像 R0010118）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010118",
+      "candidateImageIds": [
+        "R0010118",
+        "R0010119"
+      ],
+      "initialView": {
+        "yaw": 6.1864,
+        "pitch": 0.0563,
+        "zoom": 45
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797005454505",
+          "targetSpotId": "spot-03",
+          "label": "前往 祖塔前庭",
+          "yaw": 0.0522,
+          "pitch": -0.121
+        },
+        {
+          "id": "nav-1797006281343",
+          "targetSpotId": "spot-01",
+          "label": "前往 祖塔前方",
+          "yaw": 2.6172,
+          "pitch": -0.1356
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-03",
+      "visible": true,
+      "title": "祖塔前庭",
+      "subtitle": "拍攝時間 09:43・海拔 465.7m",
+      "description": "此處為埔里黃氏祖塔第 3 號實景採樣點位（共收錄 1 張環景連拍，預設代表影像 R0010121）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010121",
+      "candidateImageIds": [
+        "R0010121"
+      ],
+      "initialView": {
+        "yaw": 6.1504,
+        "pitch": -0.0813,
+        "zoom": 45
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797005523928",
+          "targetSpotId": "spot-02",
+          "label": "前往 祖塔外庭",
+          "yaw": 3.2351,
+          "pitch": -0.2964
+        },
+        {
+          "id": "nav-1797005576306",
+          "targetSpotId": "spot-04",
+          "label": "前往 祖塔正前方",
+          "yaw": 6.1101,
+          "pitch": -0.034
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-04",
+      "visible": true,
+      "title": "祖塔正前方",
+      "subtitle": "拍攝時間 09:45・海拔 463.9m",
+      "description": "此處為埔里黃氏祖塔第 4 號實景採樣點位（共收錄 2 張環景連拍，預設代表影像 R0010122）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010122",
+      "candidateImageIds": [
+        "R0010122",
+        "R0010123"
+      ],
+      "initialView": {
+        "yaw": 6.1536,
+        "pitch": 0.157,
+        "zoom": 45
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797005611034",
+          "targetSpotId": "spot-03",
+          "label": "前往 祖塔前庭",
+          "yaw": 3.071,
+          "pitch": -0.2377
+        },
+        {
+          "id": "nav-1797005644392",
+          "targetSpotId": "spot-05",
+          "label": "前往 祖塔祭祀碑",
+          "yaw": 6.1463,
+          "pitch": -0.0018
+        },
+        {
+          "id": "nav-1797005675561",
+          "targetSpotId": "spot-07",
+          "label": "前往 祖塔左側",
+          "yaw": 0.7184,
+          "pitch": -0.026
+        },
+        {
+          "id": "nav-1797005688356",
+          "targetSpotId": "spot-06",
+          "label": "前往 祖塔右側",
+          "yaw": 5.2297,
+          "pitch": -0.0133
+        },
+        {
+          "id": "nav-1797006178875",
+          "targetSpotId": "spot-10",
+          "label": "前往 祖塔前方鳥勘視角",
+          "yaw": 6.1451,
+          "pitch": 0.6878
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-05",
+      "visible": true,
+      "title": "祖塔祭祀碑",
+      "subtitle": "拍攝時間 09:46・海拔 462.5m",
+      "description": "此處為埔里黃氏祖塔第 5 號實景採樣點位（共收錄 2 張環景連拍，預設代表影像 R0010124）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010124",
+      "candidateImageIds": [
+        "R0010124",
+        "R0010125"
+      ],
+      "initialView": {
+        "yaw": 6.1657,
+        "pitch": -0.0441,
+        "zoom": 0
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797005728927",
+          "targetSpotId": "spot-06",
+          "label": "前往 祖塔右側",
+          "yaw": 4.7096,
+          "pitch": -0.0505
+        },
+        {
+          "id": "nav-1797005742308",
+          "targetSpotId": "spot-07",
+          "label": "前往 祖塔左側",
+          "yaw": 1.2872,
+          "pitch": -0.0399
+        },
+        {
+          "id": "nav-1797005763708",
+          "targetSpotId": "spot-04",
+          "label": "前往 祖塔正前方",
+          "yaw": 3.0105,
+          "pitch": -0.3406
+        },
+        {
+          "id": "nav-1797005851482",
+          "targetSpotId": "spot-10",
+          "label": "前往 祖塔前方鳥勘視角",
+          "yaw": 3.2983,
+          "pitch": -0.1309
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-06",
+      "visible": true,
+      "title": "祖塔右側",
+      "subtitle": "拍攝時間 09:51・海拔 472m",
+      "description": "此處為埔里黃氏祖塔第 6 號實景採樣點位（共收錄 3 張環景連拍，預設代表影像 R0010126）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010126",
+      "candidateImageIds": [
+        "R0010126",
+        "R0010127",
+        "R0010128"
+      ],
+      "initialView": {
+        "yaw": 1.2589,
+        "pitch": -0.0395,
+        "zoom": 45
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797006122934",
+          "targetSpotId": "spot-04",
+          "label": "前往 祖塔正前方",
+          "yaw": 1.2769,
+          "pitch": -0.1043
+        },
+        {
+          "id": "nav-1797006136663",
+          "targetSpotId": "spot-08",
+          "label": "前往 祖塔後方",
+          "yaw": 5.3697,
+          "pitch": 0.0934
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-07",
+      "visible": true,
+      "title": "祖塔左側",
+      "subtitle": "拍攝時間 09:53・海拔 466.2m",
+      "description": "此處為埔里黃氏祖塔第 7 號實景採樣點位（共收錄 3 張環景連拍，預設代表影像 R0010129）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010129",
+      "candidateImageIds": [
+        "R0010129",
+        "R0010130",
+        "R0010131"
+      ],
+      "initialView": {
+        "yaw": 2.0288,
+        "pitch": 0.0311,
+        "zoom": 45
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797005968320",
+          "targetSpotId": "spot-04",
+          "label": "前往 祖塔正前方",
+          "yaw": 1.9782,
+          "pitch": -0.1303
+        },
+        {
+          "id": "nav-1797005983401",
+          "targetSpotId": "spot-08",
+          "label": "前往 祖塔後方",
+          "yaw": 3.8564,
+          "pitch": 0.1066
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-08",
+      "visible": true,
+      "title": "祖塔後方",
+      "subtitle": "拍攝時間 09:55・海拔 464.8m",
+      "description": "此處為埔里黃氏祖塔第 8 號實景採樣點位（共收錄 2 張環景連拍，預設代表影像 R0010132）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010132",
+      "candidateImageIds": [
+        "R0010132",
+        "R0010133"
+      ],
+      "initialView": {
+        "yaw": 3.1019,
+        "pitch": 0.1882,
+        "zoom": 0
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797006016838",
+          "targetSpotId": "spot-07",
+          "label": "前往 祖塔左側",
+          "yaw": 2.1111,
+          "pitch": -0.0397
+        },
+        {
+          "id": "nav-1797006029405",
+          "targetSpotId": "spot-06",
+          "label": "前往 祖塔右側",
+          "yaw": 4.0315,
+          "pitch": -0.0303
+        },
+        {
+          "id": "nav-1797006047099",
+          "targetSpotId": "spot-09",
+          "label": "前往 祖塔後上方",
+          "yaw": 0.0628,
+          "pitch": 0.3447
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-09",
+      "visible": true,
+      "title": "祖塔後上方",
+      "subtitle": "拍攝時間 09:57・海拔 467.1m",
+      "description": "此處為埔里黃氏祖塔第 9 號實景採樣點位（共收錄 2 張環景連拍，預設代表影像 R0010134）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010134",
+      "candidateImageIds": [
+        "R0010134",
+        "R0010135"
+      ],
+      "initialView": {
+        "yaw": 3.1943,
+        "pitch": -0.3029,
+        "zoom": 0
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797006066826",
+          "targetSpotId": "spot-08",
+          "label": "前往 祖塔後方",
+          "yaw": 3.2558,
+          "pitch": -0.7771
+        },
+        {
+          "id": "nav-1797006077587",
+          "targetSpotId": "spot-07",
+          "label": "前往 祖塔左側",
+          "yaw": 2.4082,
+          "pitch": -0.5207
+        },
+        {
+          "id": "nav-1797006087120",
+          "targetSpotId": "spot-06",
+          "label": "前往 祖塔右側",
+          "yaw": 4.1249,
+          "pitch": -0.4818
+        }
+      ],
+      "infoMarkers": []
+    },
+    {
+      "id": "spot-10",
+      "visible": true,
+      "title": "祖塔前方鳥勘視角",
+      "subtitle": "拍攝時間 09:59・海拔 466.1m",
+      "description": "此處為埔里黃氏祖塔第 10 號實景採樣點位（共收錄 2 張環景連拍，預設代表影像 R0010136）。\n\n您可自由拖曳畫面環顧四周，使用滾輪或雙指縮放細看建築細節；點擊網址列加上 ?edit=1 可進入校準編輯模式自訂本點位名稱、導覽解說、代表照與 3D 移動箭頭。",
+      "activeImageId": "R0010136",
+      "candidateImageIds": [
+        "R0010136",
+        "R0010137"
+      ],
+      "initialView": {
+        "yaw": 6.0283,
+        "pitch": -0.2957,
+        "zoom": 0
+      },
+      "northYawDeg": 0,
+      "navHotspots": [
+        {
+          "id": "nav-1797005882571",
+          "targetSpotId": "spot-04",
+          "label": "前往 祖塔正前方",
+          "yaw": 0.6106,
+          "pitch": -1.1099
+        },
+        {
+          "id": "nav-1797005901942",
+          "targetSpotId": "spot-05",
+          "label": "前往 祖塔祭祀碑",
+          "yaw": 6.1956,
+          "pitch": -0.423
+        },
+        {
+          "id": "nav-1797006225790",
+          "targetSpotId": "spot-03",
+          "label": "前往 祖塔前庭",
+          "yaw": 3.0467,
+          "pitch": -0.9211
+        }
+      ],
+      "infoMarkers": []
+    }
+  ]
+}
